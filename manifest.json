@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Auto Collector",
+  "version": "1.0.0",
+  "description": "Twitch'te Drops ve Kanal Puanı ödüllerini otomatik olarak toplamayı dener.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.twitch.tv/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.twitch.tv/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Twitch Auto Collector"
+  }
+}
